@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Testing & Coverage
+coverage/
+
+# Misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+*.zip
+seatsmart.zip
+
+# Local JSON data store
+data/
+*.tmp
